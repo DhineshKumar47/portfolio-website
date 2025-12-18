@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DhineshKumar47/portfolio-website.git/static/css/main.e6c13ad2.css",
+    "main.js": "/DhineshKumar47/portfolio-website.git/static/js/main.79b78a27.js",
+    "static/js/453.22e88791.chunk.js": "/DhineshKumar47/portfolio-website.git/static/js/453.22e88791.chunk.js",
+    "index.html": "/DhineshKumar47/portfolio-website.git/index.html",
+    "main.e6c13ad2.css.map": "/DhineshKumar47/portfolio-website.git/static/css/main.e6c13ad2.css.map",
+    "main.79b78a27.js.map": "/DhineshKumar47/portfolio-website.git/static/js/main.79b78a27.js.map",
+    "453.22e88791.chunk.js.map": "/DhineshKumar47/portfolio-website.git/static/js/453.22e88791.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.79b78a27.js"
+  ]
+}
